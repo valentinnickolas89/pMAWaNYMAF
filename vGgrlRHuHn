@@ -1,0 +1,16 @@
+```python
+import random
+
+def random_code():
+    options = ["option1", "option2", "option3"]
+    choice = random.choice(options)
+
+    if choice == "option1":
+        print("Option 1 is selected")
+    elif choice == "option2":
+        print("Option 2 is selected")
+    else:
+        print("Option 3 is selected")
+
+random_code()
+```
